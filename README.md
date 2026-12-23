@@ -1,5 +1,5 @@
 # Admin Olshop — Sistem Informasi Penjualan Berbasis Web
-# UTS Pemrograman Web - Dashboard Database AdminLTE v4 [Narendra ilham akbar (2522105026) dan Selvia nur laela salim (2522105087)]
+# UTS dan UAS Pemrograman Web - Dashboard Database AdminLTE v4 [Narendra ilham akbar (2522105026) dan Selvia nur laela salim (2522105087)]
 
 Aplikasi pengelolaan toko online berbasis **PHP, MySQL, dan AdminLTE v4**. Sistem ini menyediakan satu halaman login untuk dua peran, yaitu admin toko dan pelanggan. Admin dapat mengelola produk, persediaan, pesanan, serta laporan penjualan, sedangkan pelanggan dapat melihat katalog, melakukan pemesanan, dan memantau status pesanan.
 
