@@ -1,0 +1,48 @@
+.olshop-shop {margin:0;min-height:100vh;background:#101621;color:#eff5ff;font:16px/1.55 system-ui,-apple-system,sans-serif;display:grid;grid-template-columns:228px minmax(0,1fr)}
+.olshop-shop *,.olshop-preview * {box-sizing:border-box}
+.olshop-side {padding:26px 16px;background:#161e2d;border-right:1px solid #304059}
+.olshop-brand {display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;text-decoration:none;font-size:20px;margin:0 0 32px}
+.olshop-brand span {display:grid;place-items:center;background:#a9ecda;color:#122c27;border-radius:10px;width:42px;height:42px;font-size:15px}
+.olshop-side nav {display:grid;gap:6px}
+.olshop-side nav a {color:#cedaf1;text-decoration:none;padding:9px 10px;border-radius:8px}
+.olshop-side nav a:hover,.olshop-side nav a:focus-visible {background:#2b3e57;color:#fff}
+.olshop-main {width:min(1180px,100%);padding:24px 30px 48px;margin:0 auto}
+.olshop-top,.olshop-preview-head {display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.olshop-top {color:#afc4e8;font-weight:700;font-size:12px;letter-spacing:.12em;margin-bottom:14px}
+.olshop-hero,.olshop-preview {background:radial-gradient(ellipse at top right,#174d50,transparent 65%),#1a293b;border:1px solid #385467;border-radius:17px;color:#eff5ff}
+.olshop-hero {padding:clamp(20px,4vw,42px);margin-bottom:22px}
+.olshop-hero h1 {margin:4px 0;font-size:clamp(30px,5vw,56px);line-height:1.13;letter-spacing:-.035em}
+.olshop-hero p {margin:0 0 12px}
+.olshop-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:14px}
+.olshop-card {display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #384b62;border-radius:13px;background:#1a2639;color:#eff5ff}
+.olshop-art {height:115px;display:grid;place-items:center;background:#254561;color:#b6deff}
+.olshop-art-1 {background:#154b4c;color:#b3f3db}
+.olshop-art-2 {background:#53395d;color:#f4cff5}
+.olshop-art-3 {background:#604b2d;color:#ffe0ae}
+.olshop-card-body {padding:15px;display:flex;flex-direction:column;flex:1}
+.olshop-card h3 {overflow-wrap:anywhere;margin:3px 0 5px;font:700 18px/1.3 system-ui}
+.olshop-kicker {font:700 12px/1.4 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#b9e9df;overflow-wrap:anywhere}
+.olshop-price {font:800 23px/1.25 system-ui;letter-spacing:-.025em;margin:8px 0;color:#a9ecda}
+.olshop-muted {color:#c5d4ed;margin:0 0 13px}
+.olshop-actions {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:auto}
+.olshop-btn {display:inline-block;border:1px solid #6d809b;padding:8px 12px;border-radius:8px;color:#eff5ff;background:#273953;font:700 14px/1.35 system-ui;text-decoration:none;cursor:pointer}
+.olshop-btn:hover,.olshop-btn:focus-visible {background:#394f6d;color:#fff;text-decoration:underline}
+.olshop-primary {color:#102e28;background:#a9ecda;border-color:#a9ecda}
+.olshop-primary:hover,.olshop-primary:focus-visible {color:#102e28;background:#c3f8ea}
+.olshop-form,.olshop-alert {color:#eff5ff;background:#202e43;border:1px solid #526781;border-radius:12px;padding:18px;max-width:640px;margin:14px 0}
+.olshop-form label {display:block;margin-bottom:12px;font-weight:600}
+.olshop-form input:not([type=hidden]),.olshop-form select {display:block;width:100%;color:#eff5ff;background:#121e30;border:1px solid #7586a0;border-radius:8px;padding:9px 11px;margin-top:4px;font:inherit}
+.olshop-form a:not(.olshop-btn) {color:#a9ecda}
+.olshop-error {border-color:#ffa9ac}
+.olshop-preview {padding:18px;margin:18px 0 8px}
+.olshop-preview h2 {font:800 24px/1.25 system-ui;margin:3px 0 8px;color:#eff5ff}
+.olshop-preview .olshop-grid {grid-template-columns:repeat(auto-fill,minmax(min(185px,100%),1fr));margin-top:12px}
+.olshop-preview .olshop-art {height:76px}
+.olshop-preview .olshop-art svg {width:45px;height:45px}
+@media(max-width:720px){
+  .olshop-shop {grid-template-columns:1fr}
+  .olshop-side {padding:12px 16px;border-right:0;border-bottom:1px solid #304059}
+  .olshop-side nav {display:flex;flex-wrap:wrap}
+  .olshop-brand {margin-bottom:8px}
+  .olshop-main {padding:15px}
+}

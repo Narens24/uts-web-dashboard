@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e9eef3;color:#182737;font:14px/1.45 system-ui,Arial,sans-serif}
+.toolbar{max-width:1100px;margin:18px auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:0 14px}
+.toolbar a,.toolbar button{background:white;color:#173d57;border:1px solid #a1b5c6;border-radius:8px;padding:9px 14px;text-decoration:none;font:600 14px system-ui;cursor:pointer}
+.toolbar button{margin-left:auto;background:#125e67;color:#fff;border-color:#125e67}
+.sheet{max-width:1100px;background:white;margin:0 auto 32px;padding:32px;box-shadow:0 6px 24px #56738b22}
+.title{border-bottom:3px solid #125e67;padding-bottom:12px;margin-bottom:18px}
+.brand{font-size:12px;letter-spacing:.18em;font-weight:bold;color:#125e67;margin:0}
+.title h1{font-size:30px;line-height:1.15;margin:4px 0}
+.title p{margin:2px 0}
+.totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.totals>div{border:1px solid #9fb4c1;border-radius:7px;padding:12px}
+.totals span{display:block;color:#3b4b58}
+.totals strong{font-size:21px;display:block;overflow-wrap:anywhere}
+.note,.foot{font-size:12px;color:#4c5b66}
+h2{font-size:19px;margin:20px 0 8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:13px;min-width:740px}
+th,td{border:1px solid #c4d0d8;padding:8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+thead th{background:#e6eff2;color:#143d51}
+.id{width:9%}.tanggal{width:17%}.pelanggan{width:18%}.produk{width:18%}.qty{width:7%}.nilai{width:17%}.status{width:14%}
+.angka{text-align:right;font-variant-numeric:tabular-nums}
+.grand{font-weight:700;border-top:2px solid #476273}
+.foot{margin-top:18px}
+@media(max-width:600px){.sheet{padding:16px}.totals{grid-template-columns:1fr}}
+@page{size:A4 landscape;margin:12mm}
+@media print{
+  body{background:white;color:#111;font-size:10pt}
+  .toolbar{display:none!important}
+  .sheet{max-width:none;margin:0;padding:0;box-shadow:none}
+  .title,.totals,.note,.foot{break-inside:avoid}
+  .totals{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .title h1{font-size:24pt}
+  .totals strong{font-size:17pt}
+  .scroll{overflow:visible}
+  table{min-width:0;font-size:9pt}
+  thead{display:table-header-group}
+  tr{break-inside:avoid;page-break-inside:avoid}
+  h2{break-after:avoid}
+  th,td{padding:5pt;border-color:#999}
+  thead th{background:#eee;color:#111}
+}

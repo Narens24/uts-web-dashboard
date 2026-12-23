@@ -1,0 +1,14 @@
+.kelola-filter,.kelola-stok {display:flex; flex-wrap:wrap; align-items:end; gap:9px; margin:12px 0}
+.kelola-filter label,.kelola-stok label {display:grid; gap:5px}
+.kelola-filter input,.kelola-filter select,.kelola-stok input {box-sizing:border-box; max-width:100%; border:1px solid #7185a0;border-radius:8px;padding:8px 10px;color:#eff5ff;background:#152238;font:inherit}
+.kelola-stok input {width:105px}
+.kelola-produk {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:12px;margin:16px 0}
+.kelola-item,.kelola-tabel {border:1px solid #405570;border-radius:12px;background:#1b293d;overflow:hidden}
+.kelola-item {display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:12px}
+.kelola-foto {height:100px;border-radius:8px;display:grid;place-items:center;background:#d9e8e9;color:#153339;font-size:12px;text-align:center;overflow:hidden}
+.kelola-foto img {width:100%;height:100%;object-fit:contain}
+.kelola-isi h2 {font-size:20px;margin:4px 0;overflow-wrap:anywhere}
+.kelola-tabel {overflow-x:auto;margin:14px 0}
+.kelola-tabel table {border-collapse:collapse;width:100%}
+.kelola-tabel th,.kelola-tabel td {text-align:left;padding:11px 13px;border-bottom:1px solid #405570}
+.kelola-tabel a {color:#afedda}
